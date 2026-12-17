@@ -1,1 +1,2 @@
 This is a passionate, solo project of mine, no AI was used at this project at any times, all of the lines of code were written by me (a human (probably)), and it will continue like that forever
+(I understand that AI may be useful when used properly as a tool, but I won't use them on my passionate projects, like BetterSave and RespawnControl)
