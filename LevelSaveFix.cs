@@ -16,15 +16,13 @@ using System.Collections.Generic;
 using Steamworks;
 using System.Linq;
 using GameSparks.Core;
-using System.Linq.Expressions;
-using Moserware.Numerics;
 
-[assembly: AssemblyVersion("1.0.0")]
-[assembly: AssemblyInformationalVersion("1.0.0")]
+[assembly: AssemblyVersion("1.0.1")]
+[assembly: AssemblyInformationalVersion("1.0.1")]
 
 namespace BetterSave
 {
-    [BepInPlugin("com.Milena.BetterSave", "BetterSave", "1.0.0")]
+    [BepInPlugin("com.Milena.BetterSave", "BetterSave", "1.0.1")]
     public class BetterSaveMod : BaseUnityPlugin
     {
         public static ManualLogSource Log;
@@ -1583,6 +1581,7 @@ namespace BetterSave
                 if (block.Name != "Goal Block" && block.Name != "Start Plank" && block.Name != "SetPiece_InvisibleWall" && block.Name != "SetPiece_DeathPit")
                 {
                     block.ID = OverwrittenID;
+                    OverwrittenID += 2;
                 }
             }
             timer.Stop();
